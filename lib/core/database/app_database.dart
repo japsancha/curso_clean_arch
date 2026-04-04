@@ -1,4 +1,5 @@
 import 'package:curso_clean_arch/core/database/tables/habits_table.dart';
+import 'package:path/path.dart';
 import 'package:sqflite/sqflite.dart';
 
 class AppDatabase {
@@ -13,7 +14,7 @@ class AppDatabase {
   }
 
   static Future<Database> _initDatabase() async {
-    final path = join(await getDatabasesPath(), "focus_db");
+    final path = join(await getDatabasesPath(), "focus_flow.db");
 
     return openDatabase(path, version: 1, onCreate: _onCreate);
   }

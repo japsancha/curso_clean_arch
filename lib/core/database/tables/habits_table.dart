@@ -5,7 +5,7 @@ const String habitsTableCreatedAt = "created_at";
 
 const String createHabitsTable =
     '''CREATE TABLE $habitsTableName(
-    $habitsTableId TEXT PRIMARY KEY,
+    $habitsTableId TEXT PRIMARY,
     $habitsTableTitle TEXT NOT NULL,
     $habitsTableCreatedAt TEXT NOT NULL
   )
